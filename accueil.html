@@ -2,15 +2,80 @@
 <html>
     <head>
         <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
         <title>Accueil</title>
+        <link rel="icon" type="image/x-icon" href="img/logo.png">
     </head>
-    
-    <body>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
 
+    <body style="background-image: url(img/bg.jpeg);" class="text-light">
+        <header class="container-fluid bg-success bg-gradient text-light" style="height: 100px;">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-1">
+                        <a href="accueil.html" target="_blank"><img src="img/logo1.png" alt="logo" width="100px"></a>
+                    </div>
+                    <div class="col ms-5">
+                        <div class="row">
+                        <h1>DENDANE Mohammed</h1>
+                        </div>
+                        
+                        <p class="lead">Bienvenue sur mon portfolio</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+
+        <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+            <a class="navbar-brand" href="accueil.html">Accueil</a>
+
+            <div id="navbar">
+                <ul class="navbar-nav">
+                    <li><a class="nav-link" href="cv.html">CV</a></li>
+                    <li><a class="nav-link" href="blason.html">Blason</a></li>
+                    <li><a class="nav-link" href="projet_pro.html">Projet professionnel</a></li>
+                    <li><a class="nav-link" href="carousel.html">Carousel</a></li>
+                    <li><a class="nav-link" href="cards.html">Cards</a></li>
+                    <li><a class="nav-link" href="timeline.html">Timeline</a></li>
+                    <li><a class="nav-link" href="ressources.html">Ressources</a></li>
+                </ul>
+            </div>
+        </nav>
+        
+
+        <main class="container mt-5">
+            <div class="row">
+
+                <section class="col-7 ">
+                    <article class="bg-dark p-2 mb-3">
+                        <img src="img/momo.jpeg" class="img-thumbnail w-60">
+                        <div class="text-center">
+                            <p>Status: Étudiant</p>
+                        </div>
+                    </article>
+                </section>
+
+                <aside class="col-md-5 bg-dark">
+                    <h2>DENDANE Mohammed</h2> <br><br>
+                    <b>Formation : BUT Réseaux & Télécom</b><br><br>
+                    <a href="https://iut-stmalo.univ-rennes.fr/" target="_blank" class="text-decoration-none text-light"><b>Établissement : IUT de Saint-Malo</b></a><br><br>
+                    <b>Année : 2026-2027</b><br><br>
+                    <b>Classe : FI1</b><br><br>
+                    <b>Groupe : G1</b><br><br><br>
+                    <p>Ce site est mon portfolio, a travers plusieurs sections Vous pouver me connaitre mieux !</p>
+                </aside>
+
+                <div class="col-12">
+                    <button type="submit" class="btn btn-dark">
+                        <a href="cv.html" target="_blank" class="text-light">Voir mon Cv</a>
+                    </button>
+                </div>
+
+            </div>
+        </main>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
     </body>
 </html>

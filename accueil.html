@@ -3,6 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
         <title>Accueil</title>
         <link rel="icon" type="image/x-icon" href="img/logo.png">
@@ -10,7 +11,7 @@
 
     <body style="background-image: url(img/bg.jpeg);" class="text-light">
         <header class="container-fluid bg-success bg-gradient text-light" style="height: 100px;">
-            <div class="container-fluid">
+        
                 <div class="row">
                     <div class="col-1">
                         <a href="accueil.html" target="_blank"><img src="img/logo1.png" alt="logo" width="100px"></a>
@@ -23,7 +24,6 @@
                         <p class="lead">Bienvenue sur mon portfolio</p>
                     </div>
                 </div>
-            </div>
         </header>
 
 
@@ -32,7 +32,7 @@
 
             <div id="navbar">
                 <ul class="navbar-nav">
-                    <li><a class="nav-link" href="cv.html">CV</a></li>
+                    <li><a class="nav-link" href="cv.html">Cv</a></li>
                     <li><a class="nav-link" href="blason.html">Blason</a></li>
                     <li><a class="nav-link" href="projet_pro.html">Projet professionnel</a></li>
                     <li><a class="nav-link" href="carousel.html">Carousel</a></li>
@@ -49,7 +49,10 @@
 
                 <section class="col-7 ">
                     <article class="bg-dark p-2 mb-3">
-                        <img src="img/momo.jpeg" class="img-thumbnail w-60">
+                        <div class="position-relative d-inline-block">
+                            <img src="img/momo.jpeg" class="img-thumbnail d-block">
+                            <canvas id="c" class="position-absolute top-0 start-0 w-100 h-100" style="touch-action:none"></canvas>
+                        </div>
                         <div class="text-center">
                             <p>Status: Étudiant</p>
                         </div>
@@ -77,5 +80,25 @@
 
 
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!--effet grattage-->
+        <script>
+            onload = () => {
+                const c = document.getElementById("c"), b = c.getContext("2d"), g = new Image();
+                c.width = c.clientWidth;
+                c.height = c.clientHeight;
+                g.src = "img/gratter.jpeg";
+                 g.onload = () => {
+                    b.drawImage(g, 0, 0, c.width, c.height);
+                    b.globalCompositeOperation = "destination-out";
+                };
+                c.onpointermove = e => {
+                    const r = c.getBoundingClientRect();
+                    b.beginPath();
+                    b.arc(e.clientX - r.left, e.clientY - r.top, 40, 0, 7);
+                    b.fill();
+                };
+            };
+        </script>
     </body>
 </html>
